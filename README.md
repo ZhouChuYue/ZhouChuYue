@@ -19,8 +19,10 @@ Algorithm Researcher focusing on **LLM Mathematical Reasoning, Post-Training (SF
 
 ---
 
-### Publications
+### Publications & Technical Reports
 
+- **JustRL II: Scaling Small LLMs to 128K Reasoning with a Critic**  
+  Haoxuan Pan, **Chuyue Zhou**, Xin Li, et al. · *Technical Blog* (2026) · [[Model & Citation]](https://huggingface.co/openbmb/JustRL-II-base-model) · [[Data]](https://huggingface.co/datasets/openbmb/UltraData-RL-2609)
 - **Data Science and Technology Towards AGI Part I: Tiered Data Management**  
   Yudong Wang\*, Zixuan Fu\*, Hengyu Zhao\*, Chen Zhao\*, **Chuyue Zhou**\*, et al. · *arXiv:2602.09003* (2026) · [[Paper]](https://arxiv.org/abs/2602.09003)
 - **ALW: Adaptive Layer-Wise Contrastive Decoding Enhancing Reasoning Ability in Large Language Models**  
