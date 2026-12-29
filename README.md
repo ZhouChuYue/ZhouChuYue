@@ -14,8 +14,10 @@ Algorithm Researcher focusing on **LLM Mathematical Reasoning, Post-Training (SF
   290B+ token tiered mathematical pre-training & mid-training corpus (L1 / L2 / L3) with specialized math HTML parsing, quality curation, and multi-format synthesis. Reached **#1 on Hugging Face Datasets Trending** (Feb 2026).
 - **[UltraData-SFT-2605](https://huggingface.co/datasets/openbmb/UltraData-SFT-2605)** & **[UltraData-RL-2609](https://huggingface.co/datasets/openbmb/UltraData-RL-2609)** (*Core Math Contributor*)  
   Large-scale verifiable long-CoT math SFT data (5.5M Math split) and RLVR math problem benchmark/pool (32.4K Math split, largest subset).
-- **[MiniCPM5-2B](https://huggingface.co/openbmb/MiniCPM5-2B)** & **[JustRL-II](https://huggingface.co/openbmb/JustRL-II-base-model)** (*Math Data & Post-Training Contributor*)  
-  Curriculum long-CoT SFT, critic-free RL (MGPO) ablations, RLVR difficulty calibration, and long-context training diagnostics.
+- **[MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)** & **[MiniCPM5-2B](https://huggingface.co/openbmb/MiniCPM5-2B)** (*Math Reasoning & Post-Training*)  
+  Open-source on-device reasoning models (15B-A2.5B achieved **CMO 2026 123/126** gold medal; 2B reached **AIME25/26 86.5/86.5**). Contributed math data pipelines, curriculum SFT, critic-free RL (MGPO), open-ended math proof RL, and GVR evaluation.
+- **[JustRL-II](https://huggingface.co/openbmb/JustRL-II-base-model)** (*Second Author / Math RL Data & Diagnostics*)  
+  128K long-context math RL initialization, difficulty calibration, and training diagnostics.
 
 ---
 
