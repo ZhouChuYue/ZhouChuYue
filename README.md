@@ -16,7 +16,7 @@
 
 </div>
 
-I work on **LLM mathematical reasoning across the full stack** — tiered pre-training/mid-training data systems, long-CoT SFT & RL (critic-free & long-context MoE), open-ended theorem proving, and verifiable formal/tool-use environments (Lean 4 & sandboxed execution).
+I work on **LLM mathematical reasoning across the full stack** — tiered pre-training/mid-training data systems, long-CoT SFT & RL, olympiad-level open-ended theorem proving, and formal/tool-augmented mathematical reasoning.
 
 M.Eng. & B.Eng. in Computer Science, **Soochow University** (2018–2025). Previously Research Intern at **Alibaba Tongyi Lab**.
 
@@ -25,7 +25,8 @@ M.Eng. & B.Eng. in Computer Science, **Soochow University** (2018–2025). Previ
 | Project | Role | Highlights | Links |
 | :--- | :--- | :--- | :--- |
 | **UltraData-Math** | First Author | 290B+ token tiered math corpus (L1/L2/L3); **#1 HF Datasets Trending** (Feb 2026) | [HF](https://huggingface.co/datasets/openbmb/UltraData-Math) · [Code](https://github.com/UltraData-OpenBMB/UltraData-Math) · [Paper](https://arxiv.org/abs/2602.09003) · [Spaces](https://huggingface.co/spaces/openbmb/UltraData-Math-L0-Parser) |
-| **MiniCPM5-15B-A2.5B & 2B** | Math Direction Lead | On-device reasoning models (**CMO 2026 123/126** gold medal; 2B **AIME25/26 86.5**) | [15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) · [2B](https://huggingface.co/openbmb/MiniCPM5-2B) |
+| **MiniCPM5-15B-A2.5B** | Math Direction Lead | Open-ended proof & reasoning MoE (**CMO 2026 123/126** gold medal, **IMO 2026 32/42**, **IMO-ProofBench 64.1**) | [Model](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) · [imo-harness](https://github.com/OpenBMB/MiniCPM/blob/main/eval/imo-harness/README.md) |
+| **MiniCPM5-2B** | Core Math Contributor | On-device reasoning model (**AIME25/26 86.5/86.5**, **HMMT 63.8**, **MATH-500 94.6**) | [Model](https://huggingface.co/openbmb/MiniCPM5-2B) |
 | **UltraData-SFT / RL** | Core Math Contributor | Verifiable long-CoT SFT (5.5M Math) & RLVR problem pool (32.4K Math, 37.7%) | [SFT-2605](https://huggingface.co/datasets/openbmb/UltraData-SFT-2605) · [RL-2609](https://huggingface.co/datasets/openbmb/UltraData-RL-2609) |
 | **JustRL-II** | Second Author | 128K long-context math RL initialization, difficulty calibration & diagnostics | [Base Model](https://huggingface.co/openbmb/JustRL-II-base-model) |
 
